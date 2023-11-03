@@ -7,7 +7,7 @@ PrefabCategoryDefs allow you to create new prefab categories. These will get add
 * (string) description: This description will appear when the player mouses over the category's icon. Go wild.
 * (float) priority: Order in which categories will be displayed on the catalog. Lower numbers mean they appear first. It's a float, not an int!
 * (string) icon: The location of the category's icon. Recommended 128x128 pixels. This mod's icons are in UI/Categories (inside the Textures folder)
-* (List<string>) modPrerequisites: A list of LOWERCASE packageids of mods needed for this category to be shown
+* (List string) modPrerequisites: A list of LOWERCASE packageids of mods needed for this category to be shown
 
 # Example
 
