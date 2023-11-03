@@ -10,7 +10,7 @@ PrefabDefs link everything together. The fields that can be configured in XML ar
 * (string) detailedImage: These are the preview images that the player can look at to see what comes inside the prefab item. detailedImage is also scaled and cut to work as the prefab's icon when the player clicks on a category.
 * (string) author: In case you have contributors to your mod and you want to give credit inside each prefab.
 * (float) priority: Order in which prefabs will be displayed on the catalog. Lower numbers mean they appear first. It's a float, not an int!
-* (PrefabCategoryDef) category: The [PrefabCategoryDef](https://github.com/juanosarg/AlphaPrefabs/wiki/PrefabCategoryDef)this PrefabDef is assigned to 
+* (PrefabCategoryDef) category: The [PrefabCategoryDef](https://github.com/juanosarg/AlphaPrefabs/wiki/PrefabCategoryDef) this PrefabDef is assigned to 
 * (List<PrefabCategoryDef>) categories: Alternatively, it can have several categories.
 * (KCSG.StructureLayoutDef) layout: a Layout for this prefab, which was created via [KCSG](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Exporting-buildings)
 * (float) marketvalue: Total value (in silver) you want the prefab to have. There is a Dev Mode command to calculate this, taking into account materials needed for each individual item inside and so on. The prefab will be on sale in-game for 60% of the price you set here.
