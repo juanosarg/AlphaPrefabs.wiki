@@ -46,7 +46,7 @@ Well, then you need to understand how the prefabs are structured. Basically, you
 
 ![Example](https://i.imgur.com/zzwE6D3.png)
 
-4- Regarding categories, it's a pretty simple custom def. You can see all its fields here, with examples.
+4- Regarding categories, it's a pretty simple custom def. You can see all its fields [here](https://github.com/juanosarg/AlphaPrefabs/wiki/PrefabCategoryDef), with examples.
 
-5- Finally, you can create the PrefabDefs that link all of that together. You can see all its fields here, with examples.
+5- Finally, you can create the PrefabDefs that link all of that together. You can see all its fields [here](https://github.com/juanosarg/AlphaPrefabs/wiki/PrefabDef), with examples.
 
