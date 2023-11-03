@@ -37,6 +37,9 @@ Well, then you need to understand how the prefabs are structured. Basically, you
 2- You will then use the KCSG system, which is part of the VE Framework, to export that structure's layout and symbols. KCSG has its own detailed wiki, which can be found [here](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Exporting-buildings). We will not go over all the details, just that in the end you'll have a KCSG.StructureLayoutDef and probably a bunch of KCSG.SymbolDef. These are XML files that will be part of your mod. Here for example they are stored in LayoutDefs and SymbolDefs folders
 
 ![Folders inside the Defs folder](https://i.imgur.com/cc9Rpel.png)
+
+***
+
 ![Individual XML files inside the LayoutDefs folder](https://i.imgur.com/1dcnabD.png)
 
 3- At this point, you can create in-game a screenshot to edit it into a preview image for the prefab. Note that these images are BY FAR the highest impact the mod will have on game performance (during game loading, in this case), as they add up. For that reason I keep them quite small, and they are stretched inside the game. I also tinify them to make them occupy less disk space. You can use [https://tinypng.com/](https://tinypng.com/) for that. The preview images are stored in your mod's Textures folder. In Alpha Prefabs they are in Textures/UI/Prefabs_Preview
