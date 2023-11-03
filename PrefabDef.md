@@ -11,13 +11,13 @@ PrefabDefs link everything together. The fields that can be configured in XML ar
 * (string) author: In case you have contributors to your mod and you want to give credit inside each prefab.
 * (float) priority: Order in which prefabs will be displayed on the catalog. Lower numbers mean they appear first. It's a float, not an int!
 * (PrefabCategoryDef) category: The [PrefabCategoryDef](https://github.com/juanosarg/AlphaPrefabs/wiki/PrefabCategoryDef) this PrefabDef is assigned to 
-* (List<PrefabCategoryDef>) categories: Alternatively, it can have several categories.
+* (List PrefabCategoryDef) categories: Alternatively, it can have several categories.
 * (KCSG.StructureLayoutDef) layout: a Layout for this prefab, which was created via [KCSG](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Exporting-buildings)
 * (float) marketvalue: Total value (in silver) you want the prefab to have. There is a Dev Mode command to calculate this, taking into account materials needed for each individual item inside and so on. The prefab will be on sale in-game for 60% of the price you set here.
-* (List<ResearchProjectDef>) researchPrerequisites: A list of research projects the prefab will need to be built. If this isn't set, prefabs would give players access to buildings they shouldn't be able to build yet. There is however a mod option to toggle this, but it should be up to the players. There is a Dev Mode command to calculate these. NOTE: if you want to add modded research projects here, I recommend you add them via XPATH patch.
-* (List<string>) modPrerequisites: A list of LOWERCASE packageids of mods needed for this prefab to be shown.
-* (List<string>) suggestedMods: A list of plain mod names (no packageid needed, just write whatever) to suggest to the player.
-* (List<LayoutVariationsWithName>) variations: Prefab [variations](https://github.com/juanosarg/AlphaPrefabs/wiki/LayoutVariationsWithName) require their own explanation
+* (List ResearchProjectDef) researchPrerequisites: A list of research projects the prefab will need to be built. If this isn't set, prefabs would give players access to buildings they shouldn't be able to build yet. There is however a mod option to toggle this, but it should be up to the players. There is a Dev Mode command to calculate these. NOTE: if you want to add modded research projects here, I recommend you add them via XPATH patch.
+* (List string) modPrerequisites: A list of LOWERCASE packageids of mods needed for this prefab to be shown.
+* (List string) suggestedMods: A list of plain mod names (no packageid needed, just write whatever) to suggest to the player.
+* (List LayoutVariationsWithName) variations: Prefab [variations](https://github.com/juanosarg/AlphaPrefabs/wiki/LayoutVariationsWithName) require their own explanation
 
 # Example
 
